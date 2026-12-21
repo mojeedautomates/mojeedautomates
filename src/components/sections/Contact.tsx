@@ -179,8 +179,8 @@ export function Contact({ formOnly = false }: Props) {
               <span className="text-[#7B5EA7]">That Runs Itself.</span>
             </h2>
             <p className="mt-5 text-muted-foreground max-w-2xl mx-auto lg:mx-0 lg:max-w-md leading-relaxed">
-              Tell me about the workflow that's eating your week. I'll come back with a
-              plan for how to automate it, what it'll cost, and how long it takes.
+              Tell me which part of your work takes too much time. I will follow up
+              with a clear outline, expected cost, and timeline.
             </p>
 
             <a

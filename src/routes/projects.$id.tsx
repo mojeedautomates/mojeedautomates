@@ -233,7 +233,7 @@ function ProjectDetail() {
               <video
                 src={project.video}
                 controls
-                preload="metadata"
+                preload="none"
                 playsInline
                 className="w-full h-auto bg-black"
               />

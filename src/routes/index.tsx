@@ -63,7 +63,7 @@ export const Route = createFileRoute("/")({
           areaServed: "Worldwide",
           serviceType: [
             "AI Automation",
-            "RAG Systems",
+            "Document Search",
             "AI Agents",
             "Workflow Automation",
           ],

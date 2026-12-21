@@ -57,7 +57,7 @@ const projectCatalog: Project[] = [
     id: "multi-channel-support-agent",
     title: "Multi Channel AI Customer Support Agent",
     description:
-      "A customer support system that handles enquiries across WhatsApp, website chat, and email through one shared workflow. It uses the business knowledge base and conversation history to provide useful responses, keeps customer records organized, and passes complex or unresolved cases to a person when needed.",
+      "A support system for WhatsApp, website chat, and email. The AI agent checks the business knowledge base, remembers previous conversations, organizes customer records, and passes complex or unresolved cases to a person when needed.",
     tags: ["n8n", "OpenAI", "Supabase", "PostgreSQL", "Vector Store", "Airtable", "WhatsApp", "Website Chat", "Gmail", "Webhooks", "n8n Forms", "Google Apps Script"],
     problem:
       "Businesses receive enquiries across several channels, which makes it harder to deliver consistent support and keep conversation records up to date. Customers may need to repeat information when they switch channels, while staff spend time answering recurring questions. Chatbots can also lose conversation history, answer without enough business information, or continue replying after a person takes over. Without clear handoff tracking, unresolved cases can be missed.",
@@ -82,8 +82,8 @@ const projectCatalog: Project[] = [
     screenshots: [
       { url: "/assets/projects/support_agent_1.png", caption: "Multi Channel AI Support Agent full workflow canvas" },
       { url: "/assets/projects/support_agent_3.png", caption: "Internal escalation reminder workflow" },
-      { url: "/assets/projects/support_agent_4.png", caption: "Knowledge Base Ingestion workflow" },
-      { url: "/assets/projects/support_agent_5.png", caption: "Escalation Status Update workflow" },
+      { url: "/assets/projects/support_agent_4.png", caption: "Knowledge base ingestion workflow" },
+      { url: "/assets/projects/support_agent_5.png", caption: "Escalation status update workflow" },
       { url: "/assets/projects/support_agent_6.png", caption: "Central error monitoring and notifications workflow" },
       { url: "/assets/projects/support_agent_7.png", caption: "Website chat widget answering a customer enquiry" },
       { url: "/assets/projects/support_agent_8.png", caption: "Human escalation email with full customer context" },
@@ -97,16 +97,16 @@ const projectCatalog: Project[] = [
     id: "whatsapp-ordering-agent",
     title: "WhatsApp Ordering AI Agent",
     description:
-      "A WhatsApp assistant for a restaurant that handles orders from menu questions through kitchen notifications, with no manual staff handoff for routine orders.",
+      "A WhatsApp assistant for a restaurant that handles orders from menu questions through kitchen notifications, without staff needing to manage routine orders.",
     tags: ["n8n", "WhatsApp", "Google Gemini", "Supabase", "Google Sheets", "Telegram"],
     problem:
-      "Restaurants weren't losing customers over food quality, they were losing them in chats staff couldn't keep up with. The same questions got answered over and over, and every order had to be manually taken and tracked, pulling staff away from the floor and slowing down service during busy hours.",
+      "Restaurant staff struggled to keep up with customer chats during busy hours. Repeated menu questions and manually recording each order took staff away from customers in the dining room and slowed service.",
     process: [
-      "A customer messages on WhatsApp and the AI responds immediately, answering questions using a fixed knowledge base and handling the conversation like a human waiter would.",
+      "A customer messages on WhatsApp and the assistant responds immediately using the restaurant's menu and service information.",
       "The assistant takes the order, asks for the customer's name and phone number, and confirms pickup or delivery. It collects an address only for deliveries.",
       "Each finalized order gets a unique ID and is logged into Google Sheets with the customer's details.",
-      "A 3-minute edit window opens after the order is finalized, during which the customer can request changes and the AI updates the order accordingly.",
-      "Once the window closes, no further changes are accepted, and the kitchen is automatically notified on Telegram with the finalized order.",
+      "A three minute edit window opens after checkout, allowing the customer to request changes before the order is sent to the kitchen.",
+      "When the edit window closes, the order is finalized and sent to the kitchen through Telegram.",
     ],
     result:
       "Customers can place orders without waiting for staff, and each confirmed order reaches the kitchen in a clear format. Requests about items outside the menu are handled without guessing.",
@@ -127,7 +127,7 @@ const projectCatalog: Project[] = [
     id: "lead-generation-engine",
     title: "Lead Generation & Outreach Engine",
     description:
-      "An outbound pipeline that finds suitable prospects, prepares personalized outreach, and schedules follow up emails. Follow ups stop when a prospect replies.",
+      "An outbound pipeline that finds suitable prospects, prepares personalized outreach, and schedules follow up emails. Scheduled messages stop when a prospect replies.",
     tags: ["n8n", "Google Sheets", "Apify", "Firecrawl", "OpenAI", "Gmail"],
     problem:
       "Finding prospects, checking their contact details, and drafting outreach emails by hand took time and limited the number of businesses the team could contact. Follow up tracking was inconsistent, which sometimes meant a prospect received another email after already replying.",
@@ -186,7 +186,7 @@ const projectCatalog: Project[] = [
     id: "instant-lead-capture",
     title: "Instant Lead Capture & Response",
     description:
-      "A custom built website and automated backend for a construction, roofing, and plumbing company. Designed to score, quote and respond to estimate requests in under 60 seconds while general contact form submissions get an instant acknowledgment.",
+      "A website and automation for a construction, roofing, and plumbing company. It scores estimate requests and sends a quote within 60 seconds, while general enquiries receive an immediate acknowledgment.",
     tags: ["n8n", "Google Sheets", "Google Drive", "Gmail", "Slack"],
     problem:
       "Estimate requests and general enquiries were arriving through the site with no consistent response window. Motivated buyers ready to book would move on to a competitor before the team saw the message, and general enquiries often sat unanswered long enough that people assumed the form hadn't submitted.",
@@ -197,13 +197,13 @@ const projectCatalog: Project[] = [
       "The crew is alerted in the team's messaging app with the relevant lead details.",
     ],
     result:
-      "Every visitor who fills out a form on the site whether requesting a quote or just reaching out gets an immediate response. Estimate requests get a full branded quote in under 60 seconds, and general enquiries get instant confirmation that their message landed, with zero manual work on the company's end.",
+      "Every website form receives an immediate response. Estimate requests receive a branded quote within 60 seconds, and other enquiries receive confirmation, without staff needing to send either by hand.",
     impact:
       "No visitor is left wondering if their form actually submitted. Motivated buyers get locked in before competitors even see the enquiry, and the crew stays focused on fieldwork instead of chasing down or reassuring leads manually.",
     cover: instantCover,
     coverColor: "#C026D3",
     screenshots: [
-      { url: estimate1.url, caption: "n8n workflow — Estimate & Follow Up" },
+      { url: estimate1.url, caption: "Estimate request and follow up workflow" },
       { url: estimate2.url, caption: "Website estimate request form" },
       { url: estimate4.url, caption: "Lead capture sheet" },
       { url: estimate5.url, caption: "Branded quote email to the customer" },
@@ -214,10 +214,10 @@ const projectCatalog: Project[] = [
     id: "client-onboarding",
     title: "Client Onboarding & Fulfillment",
     description:
-      "An automated onboarding pipeline that takes a new client from form submission to a fully provisioned project setup, CRM profile, project board, shared drive, welcome email, and internal notification, all without manual setup work.",
+      "An onboarding workflow that creates a new client's CRM profile, project board, shared folder, and welcome email after a form submission.",
     tags: ["n8n", "Airtable", "Asana", "Google Drive", "Gmail", "Slack"],
     problem:
-      "Onboarding a new client involved a long list of manual, repetitive setup tasks: creating CRM records, checking for duplicate client profiles, setting up a new project board from scratch, creating folder structures, assigning the right manager, and sending a welcome email. Each step took time, was easy to get wrong or skip, and pulled staff away from actual client work every time a new deal closed.",
+      "Welcoming a new client involved a long list of manual tasks: creating customer records, checking for duplicates, setting up a project board and shared folders, assigning a manager, and sending a welcome email. The work took time and could be easy to get wrong or overlook.",
     process: [
       "A new submission is checked against existing client records to avoid duplicates, and a project profile is created with the right manager assigned automatically.",
       "A project board is created in Asana from a master template, with tasks, deadlines, and assignees already set.",
@@ -226,13 +226,13 @@ const projectCatalog: Project[] = [
       "Errors are flagged automatically if anything fails.",
     ],
     result:
-      "A single form submission now sets up everything a new client needs, a CRM profile, a project board, a folder structure, and a welcome email in minutes instead of hours, with no manual data entry and no missed steps.",
+      "A single form submission sets up a new client's CRM profile, project board, shared folder, and welcome email in minutes instead of hours.",
     impact:
       "Every new client gets the same consistent, professional onboarding experience regardless of who's on staff that day. The setup work that used to take a team member an hour or more across multiple tools now happens automatically, freeing them to focus on the client relationship instead of admin work.",
     cover: onboardingCover,
     coverColor: "#4338CA",
     screenshots: [
-      { url: logicOn6.url, caption: "n8n workflow — Logic Layer Onboarding" },
+      { url: logicOn6.url, caption: "Client onboarding workflow" },
       { url: logicOn1.url, caption: "Airtable client & project board" },
       { url: logicOn2.url, caption: "Client onboarding intake form" },
       { url: logicOn.url, caption: "Internal Slack notification" },
@@ -246,7 +246,7 @@ const projectCatalog: Project[] = [
       "An accounts receivable workflow that tracks invoice status, identifies overdue accounts, and sends tailored reminder emails at set intervals.",
     tags: ["n8n", "Google Sheets", "Google Gemini", "Gmail"],
     problem:
-      "Organizations lose predictable cash flow and waste critical resources manually tracking overdue invoices. Traditional billing systems rely on static, easily ignored reminders that fail to address client specific nuances. Without continuous oversight and structured escalation intervals, overdue balances compound, tracking gaps widen, and collections stall, directly harming operational liquidity.",
+      "Organizations can lose reliable cash flow when staff have to track overdue invoices by hand. Generic reminders may not address a customer's circumstances, and without clear follow up intervals, unpaid balances and tracking gaps can grow.",
     process: [
       "Payment status is monitored continuously through a polling trigger.",
       "Days overdue are calculated and grouped into set intervals: 7, 14, 21, or 28 days.",
@@ -255,13 +255,13 @@ const projectCatalog: Project[] = [
       "The database is updated to prevent duplicate tracking or repeat sends.",
     ],
     result:
-      "An end to end automated collection framework that eliminates manual tracking entirely. The pipeline tracks payment status, isolates overdue accounts, and uses AI to generate and send custom, escalating email sequences that protect client relationships while accelerating payment.",
+      "An invoice collection workflow that tracks payment status, flags overdue accounts, and sends tailored reminders at set intervals. It gives the finance team a consistent way to follow up while keeping communication professional.",
     impact:
       "Reminders go out as soon as an account reaches an overdue threshold instead of waiting for someone to check manually. This returns about 10 hours each week to the finance team.",
     cover: invoiceCover,
     coverColor: "#2563EB",
     screenshots: [
-      { url: bmlInvoice.url, caption: "n8n workflow — BML Invoice Collection System" },
+      { url: bmlInvoice.url, caption: "Invoice collection workflow" },
       { url: bmlInvoice2.url, caption: "Invoice tracking sheet" },
       { url: bmlInvoice1.url, caption: "Personalized invoice reminder email" },
     ],
@@ -270,15 +270,15 @@ const projectCatalog: Project[] = [
     id: "grant-qualification",
     title: "Grant Discovery & Qualification System",
     description:
-      "An AI system that discovers funding opportunities, matches them to a hospital profile, and generates application drafts.",
+      "A system that finds funding opportunities, checks how they match a hospital's requirements, and prepares application drafts.",
     tags: ["n8n", "Google Sheets", "Google Gemini", "Google Calendar", "Google Docs", "Google Drive"],
     problem:
-      "Hospitals and healthcare facilities miss out on critical funding opportunities because manually auditing massive databases of grant requirements against complex institutional profiles is incredibly time consuming. This intensive review process makes it nearly impossible to identify and apply for perfectly aligned grants before application deadlines.",
+      "Hospitals and healthcare facilities can miss funding opportunities when staff have to compare long lists of grant requirements with detailed institutional criteria by hand. This research takes time and makes it harder to find suitable grants before application deadlines.",
     process: [
-      "New grant opportunities are automatically ingested as they become available.",
-      "Each grant is cross-referenced against a detailed hospital criteria profile.",
-      "The data is routed to an AI agent for a detailed analysis of the grant's requirements.",
-      "The AI agent evaluates compatibility and outputs a qualification score against a set compliance threshold.",
+      "New grant opportunities are added to the system as they become available.",
+      "Each opportunity is compared with the hospital's requirements and profile.",
+      "The system reviews the grant requirements and summarizes the details for staff.",
+      "Each grant receives a qualification score based on the hospital's agreed criteria.",
     ],
     result:
       "The system filters out low scoring opportunities and adds grants that meet the hospital's criteria to a shared tracker. This reduces time spent reviewing grants and helps staff prioritize suitable funding opportunities.",
@@ -287,13 +287,13 @@ const projectCatalog: Project[] = [
     cover: grantCover,
     coverColor: "#A855F7",
     screenshots: [
-      { url: bmlGrant.url, caption: "n8n workflow — Grant Scout + Match" },
+      { url: bmlGrant.url, caption: "Grant discovery and matching workflow" },
       { url: bmlGrant5.url, caption: "The Drafter workflow" },
       { url: bmlGrant9.url, caption: "Scheduler + Reminder workflow" },
       { url: bmlGrant3.url, caption: "Grant Details sheet" },
       { url: bmlGrant1.url, caption: "Hospital profile sheet" },
       { url: bmlGrant4.url, caption: "Grant and hospital match tracker" },
-      { url: bmlGrant2.url, caption: "AI-drafted proposal notification" },
+      { url: bmlGrant2.url, caption: "Draft proposal notification" },
     ],
   },
 ];
