@@ -21,7 +21,7 @@ import { Reveal } from "../Reveal";
 
 const automationWorkflows = [
   { name: "AI Agents", icon: Bot },
-  { name: "RAG Pipelines", icon: Database },
+  { name: "Document Search Systems", icon: Database },
   { name: "Connected Workflow Design", icon: GitBranch },
   { name: "Lead Generation Systems", icon: Users },
   { name: "Appointment Booking & Reminders", icon: Calendar },
@@ -68,8 +68,7 @@ export function Skills() {
             The Stack Behind <span className="text-[#7B5EA7]">The Systems.</span>
           </h2>
           <p className="mt-5 text-muted-foreground max-w-2xl mx-auto">
-            A practical toolkit selected for reliable work, backed by experience using
-            these tools in production.
+            A practical set of tools chosen for dependable day to day work.
           </p>
         </div>
       </Reveal>

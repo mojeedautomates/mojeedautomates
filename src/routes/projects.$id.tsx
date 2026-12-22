@@ -17,7 +17,7 @@ export const Route = createFileRoute("/projects/$id")({
     if (!loaderData) {
       return {
         meta: [
-          { title: "Project not found — Mojeed Automates" },
+          { title: "Project not found | Mojeed Automates" },
           { name: "robots", content: "noindex" },
         ],
       };
@@ -25,7 +25,7 @@ export const Route = createFileRoute("/projects/$id")({
     const url = `${SITE_URL}/projects/${params.id}`;
     return {
       meta: [
-        { title: `${loaderData.project.title} — Mojeed Automates` },
+        { title: `${loaderData.project.title} | Mojeed Automates` },
         { name: "description", content: loaderData.project.description },
         { name: "robots", content: "index, follow" },
         { property: "og:title", content: loaderData.project.title },

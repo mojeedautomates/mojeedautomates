@@ -104,14 +104,14 @@ const projectCatalog: Project[] = [
     process: [
       "A customer messages on WhatsApp and the assistant responds immediately using the restaurant's menu and service information.",
       "The assistant takes the order, asks for the customer's name and phone number, and confirms pickup or delivery. It collects an address only for deliveries.",
-      "Each finalized order gets a unique ID and is logged into Google Sheets with the customer's details.",
+      "Each confirmed order receives a unique ID and is saved in Google Sheets with the customer's contact details.",
       "A three minute edit window opens after checkout, allowing the customer to request changes before the order is sent to the kitchen.",
       "When the edit window closes, the order is finalized and sent to the kitchen through Telegram.",
     ],
     result:
       "Customers can place orders without waiting for staff, and each confirmed order reaches the kitchen in a clear format. Requests about items outside the menu are handled without guessing.",
     impact:
-      "The restaurant can handle more orders without adding staff. Customers receive consistent service throughout the day, and the kitchen gets complete orders instead of having to chase down details during a rush.",
+      "The restaurant can handle more orders without adding staff. Customers receive consistent service throughout the day, and the kitchen gets complete orders instead of chasing down missing details during a rush.",
     cover: whatsappCover,
     coverColor: "#3B82F6",
     screenshots: [
@@ -135,8 +135,8 @@ const projectCatalog: Project[] = [
       "Web scraping engines extract lead data from targeted websites based on search parameters.",
       "An AI agent analyzes each lead's site to identify specific technical and operational gaps.",
       "A personalized pitch is generated based on those gaps, and the initial outreach email is sent.",
-      "If a prospect has not replied, the system sends up to four follow up emails after 3, 7, 14, and 28 days.",
-      "Before each follow up, the system checks for a reply. If the prospect has responded, it stops sending emails and notifies the team to continue the conversation.",
+      "If a prospect has not replied, the system sends up to four follow up emails, scheduled for days 3, 7, 14, and 28.",
+      "Before sending a follow up, the system checks for a reply. If the prospect has responded, it stops the sequence and notifies the team.",
     ],
     result:
       "Prospect information is organized into contact records, and each prospect receives a tailored outreach email. The scheduled follow up sequence stops as soon as a real conversation begins.",
@@ -168,7 +168,7 @@ const projectCatalog: Project[] = [
     result:
       "When the restaurant plans its menu, the base provides an up to date cost breakdown. Kitchen staff can see the daily cooking schedule, and managers can estimate market expenses without calculating each dish by hand.",
     impact:
-      "The updated cost calculations give managers a clearer basis for budgeting and reduce time spent checking figures by hand. The team can focus more on running the restaurant and less on spreadsheet calculations.",
+      "Current ingredient prices flow into recipe and menu costs, giving managers a clearer basis for budgeting. The team spends less time checking figures by hand and more time running the restaurant.",
     cover: menuCostCover,
     coverColor: "#7B5EA7",
     screenshots: [
@@ -194,12 +194,12 @@ const projectCatalog: Project[] = [
       "A form submission on the website triggers the workflow instantly. Estimate requests and general contact messages are handled on separate tracks.",
       "Estimate requests are scored, logged to a spreadsheet, and sent as a branded quote email within 60 seconds.",
       "For general contact form submissions: an instant acknowledgment email is sent confirming the message was received.",
-      "The crew is alerted in the team's messaging app with the relevant lead details.",
+      "The crew receives an alert in its messaging app with the relevant enquiry details.",
     ],
     result:
       "Every website form receives an immediate response. Estimate requests receive a branded quote within 60 seconds, and other enquiries receive confirmation, without staff needing to send either by hand.",
     impact:
-      "No visitor is left wondering if their form actually submitted. Motivated buyers get locked in before competitors even see the enquiry, and the crew stays focused on fieldwork instead of chasing down or reassuring leads manually.",
+      "Visitors receive confirmation that their message went through, and potential customers receive a quote promptly. The crew can stay focused on fieldwork instead of manually checking form submissions.",
     cover: instantCover,
     coverColor: "#C026D3",
     screenshots: [
@@ -228,7 +228,7 @@ const projectCatalog: Project[] = [
     result:
       "A single form submission sets up a new client's CRM profile, project board, shared folder, and welcome email in minutes instead of hours.",
     impact:
-      "Every new client gets the same consistent, professional onboarding experience regardless of who's on staff that day. The setup work that used to take a team member an hour or more across multiple tools now happens automatically, freeing them to focus on the client relationship instead of admin work.",
+      "Every new client receives the same onboarding steps, regardless of who is on staff. Setup tasks that could take an hour across several tools now happen automatically, giving the team more time to focus on client relationships.",
     cover: onboardingCover,
     coverColor: "#4338CA",
     screenshots: [
@@ -248,11 +248,11 @@ const projectCatalog: Project[] = [
     problem:
       "Organizations can lose reliable cash flow when staff have to track overdue invoices by hand. Generic reminders may not address a customer's circumstances, and without clear follow up intervals, unpaid balances and tracking gaps can grow.",
     process: [
-      "Payment status is monitored continuously through a polling trigger.",
-      "Days overdue are calculated and grouped into set intervals: 7, 14, 21, or 28 days.",
-      "An AI agent processes the invoice details and drafts a tailored escalation email matching the current tier.",
-      "The drafted email is sent through Gmail.",
-      "The database is updated to prevent duplicate tracking or repeat sends.",
+      "The system checks the latest invoice payment status at regular intervals.",
+      "Overdue invoices are grouped by how many days payment is late: 7, 14, 21, or 28 days.",
+      "An AI assistant prepares a reminder that matches the invoice details and how overdue the payment is.",
+      "The reminder is sent through Gmail.",
+      "The tracking record is updated to prevent duplicate reminders.",
     ],
     result:
       "An invoice collection workflow that tracks payment status, flags overdue accounts, and sends tailored reminders at set intervals. It gives the finance team a consistent way to follow up while keeping communication professional.",
@@ -281,9 +281,9 @@ const projectCatalog: Project[] = [
       "Each grant receives a qualification score based on the hospital's agreed criteria.",
     ],
     result:
-      "The system filters out low scoring opportunities and adds grants that meet the hospital's criteria to a shared tracker. This reduces time spent reviewing grants and helps staff prioritize suitable funding opportunities.",
+      "The system removes low scoring opportunities and adds grants that fit the hospital's criteria to a shared tracker. This reduces review time and helps staff focus on suitable funding opportunities.",
     impact:
-      "Suitable grants are identified and flagged more consistently than they would be through manual research alone. Draft applications are prepared sooner, giving healthcare staff more time for clinical work.",
+      "Staff can find and flag grants that fit the hospital's criteria, instead of relying on manual searches alone. Draft applications are prepared sooner, leaving healthcare staff more time for clinical work.",
     cover: grantCover,
     coverColor: "#A855F7",
     screenshots: [

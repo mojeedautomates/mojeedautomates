@@ -10,7 +10,7 @@ export function WhatIBuild() {
     },
     {
       icon: Database,
-      title: "RAG Pipelines",
+      title: "Document Search",
       body: "Search tools that find relevant information in your documents, support tickets, and procedures, with sources to check.",
     },
     {
@@ -33,7 +33,7 @@ export function WhatIBuild() {
             What I Build
           </div>
           <h2 className="mt-3 text-4xl sm:text-5xl font-bold tracking-tight">
-            Systems That Quietly <span className="text-[#7B5EA7]">Run The Business.</span>
+            Systems That Fit <span className="text-[#7B5EA7]">Your Business.</span>
           </h2>
         </div>
       </Reveal>

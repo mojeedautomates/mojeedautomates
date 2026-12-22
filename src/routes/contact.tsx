@@ -2,7 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { Contact } from "../components/sections/Contact";
 import { SITE_URL, OG_IMAGE } from "../lib/site";
 
-const TITLE = "Contact — Mojeed Automates";
+const TITLE = "Contact | Mojeed Automates";
 const DESCRIPTION = "Contact Mojeed Salisu to discuss business workflows you would like to improve or automate.";
 
 export const Route = createFileRoute("/contact")({

@@ -104,7 +104,7 @@ export function Lightbox({ images, index, onClose, onNav }: Props) {
         />
         {img.caption && (
           <figcaption className="text-sm text-white/80 text-center px-4">
-            {img.caption} {images.length > 1 && <span className="text-white/50">— {index + 1} / {images.length}</span>}
+            {img.caption} {images.length > 1 && <span className="text-white/50"> · {index + 1} / {images.length}</span>}
           </figcaption>
         )}
       </figure>

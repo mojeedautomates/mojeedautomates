@@ -2,7 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { ProjectsSection } from "../components/sections/Projects";
 import { SITE_URL, OG_IMAGE } from "../lib/site";
 
-const TITLE = "Projects — Mojeed Automates";
+const TITLE = "Projects | Mojeed Automates";
 const DESCRIPTION = "Examples of practical automation workflows built to improve customer support, lead follow up, and everyday business operations.";
 
 export const Route = createFileRoute("/projects/")({
